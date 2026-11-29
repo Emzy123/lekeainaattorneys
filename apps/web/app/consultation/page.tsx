@@ -124,7 +124,7 @@ export default function ConsultationWizardPage() {
       <div className="w-full lg:w-[55%] relative hidden lg:flex flex-col justify-between bg-lex-navy text-white p-16 overflow-hidden">
         <div
           className="absolute inset-0 bg-cover bg-center opacity-10"
-          style={{ backgroundImage: 'url("https://images.unsplash.com/photo-1589829085413-56de8ae18c73?q=80&w=2000&auto=format&fit=crop")' }}
+          style={{ backgroundImage: 'url("https://images.unsplash.com/photo-1603644448048-28a7e5122f0a?q=80&w=2000&auto=format&fit=crop")' }}
         />
         <div className="absolute inset-0 bg-gradient-to-br from-lex-navy via-lex-navy/95 to-lex-navy/80" />
 
