@@ -23,7 +23,7 @@ export default async function HomePage() {
         {/* Background Image with Navy Overlay */}
         <div 
           className="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat"
-          style={{ backgroundImage: 'url("https://images.unsplash.com/photo-1589829085413-56de8ae18c73?q=80&w=2000&auto=format&fit=crop")', backgroundAttachment: 'fixed' }}
+          style={{ backgroundImage: 'url("https://images.unsplash.com/photo-1603644448048-28a7e5122f0a?q=80&w=2000&auto=format&fit=crop")', backgroundAttachment: 'fixed' }}
         >
           <div className="absolute inset-0 bg-gradient-to-r from-lex-navy/90 to-lex-navy/60"></div>
         </div>
