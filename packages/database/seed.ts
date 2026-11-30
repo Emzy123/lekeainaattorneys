@@ -116,7 +116,49 @@ async function main() {
   }
   console.log(`✅ Seeded ${resources.length} premium resources`);
 
-  console.log('Database seeding complete! 🌱');
+    // 6. Create Testimonials
+  const testimonials = [
+    {
+      name: 'Adaeze Okafor',
+      company: 'Okafor Logistics Ltd',
+      content:
+        'LEX handled our commercial lease dispute with real clarity. We always knew where things stood, and the settlement came in well ahead of schedule.',
+      rating: 5,
+      published: true,
+      order: 1,
+    },
+    {
+      name: 'Tunde Bakare',
+      company: 'Bakare Foods',
+      content:
+        'From incorporation to our first investor agreement, the team made complex paperwork simple. Responsive, precise and genuinely invested in our growth.',
+      rating: 5,
+      published: true,
+      order: 2,
+    },
+    {
+      name: 'Mrs. Ifeoma Nwankwo',
+      company: 'Private Client',
+      content:
+        'They guided my family through a difficult probate matter with patience and care. I felt heard at every step.',
+      rating: 5,
+      published: true,
+      order: 3,
+    },
+  ];
+
+  for (const testimonial of testimonials) {
+    // Upsert isn't as clean without a unique identifier, so we check first
+    const exists = await prisma.testimonial.findFirst({
+      where: { name: testimonial.name },
+    });
+    if (!exists) {
+      await prisma.testimonial.create({ data: testimonial });
+    }
+  }
+
+  console.log(`✅ Seeded ${testimonials.length} testimonials`);
+console.log('Database seeding complete! 🌱');
 }
 
 main()
